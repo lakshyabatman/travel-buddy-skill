@@ -5,7 +5,7 @@
 # Review every Dependabot bump of fast-flights and primp before merging.
 fast-flights==3.1.0
 primp==2.0.1
-protobuf==7.36.2
+protobuf==7.37.0
 selectolax==1.0.2
 typing_extensions==4.16.0
 PyYAML==6.0.4
